@@ -1,0 +1,6 @@
+title: "How to Master React: The Complete 2027 Roadmap"
+description: "How to master React in 2027: a free staged roadmap from components and hooks to Server Components, React Compiler, performance, testing and Next.js, with time estimates, projects, library comparisons and verified resources."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
